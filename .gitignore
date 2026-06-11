@@ -1,0 +1,38 @@
+# Node / React
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Python / Flask
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+plant_disease_model.keras
+
+# Operating System
+.DS_Store
+Thumbs.db
+
+# IDE / Gemini Caches
+.gemini/
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.log
